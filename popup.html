@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Storage Editor</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Storage Editor</h1>
+
+    <div class="storage-type">
+      <label>Storage Type:</label>
+      <select id="storageType">
+        <option value="localStorage">localStorage</option>
+        <option value="sessionStorage">sessionStorage</option>
+      </select>
+    </div>
+
+    <div class="entries-section">
+      <h2>Key-Value Pairs</h2>
+      <div id="entriesList"></div>
+      <button id="addEntryBtn" class="btn btn-secondary">+ Add Entry</button>
+    </div>
+
+    <div class="actions">
+      <button id="saveSettingsBtn" class="btn btn-primary">Save Settings</button>
+      <button id="applyBtn" class="btn btn-success">Apply to Current Tab</button>
+    </div>
+
+    <div id="status" class="status"></div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
